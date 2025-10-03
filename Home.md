@@ -8,13 +8,13 @@ This wiki provides guides and examples for customizing the Deep Beneath dimensio
 
 ## 📖 Contents
 
-* [[Adding Ores to the Deep Beneath](https://github.com/darklotus781/Dimension-Expansion/wiki/Customizing-Ores-in-Deep-Beneath)]
+* [Adding Ores to the Deep Beneath](https://github.com/darklotus781/Dimension-Expansion/wiki/Customizing-Ores-in-Deep-Beneath)  
   Learn how to add, remove, or override ore generation with datapacks.
 
-* [[Adding GeOre Geodes](https://github.com/darklotus781/Dimension-Expansion/wiki/Adding-GeOres-to-Deep-Beneath)]
+* [Adding GeOre Geodes](https://github.com/darklotus781/Dimension-Expansion/wiki/Adding-GeOres-to-Deep-Beneath)  
   Guide for integrating the GeOre mod geodes into the Deep Beneath.
 
-* [[Adding Modded Ores](https://github.com/darklotus781/Dimension-Expansion/wiki/Adding-Modded-Ores-to-Deep-Beneath)]
+* [Adding Modded Ores](https://github.com/darklotus781/Dimension-Expansion/wiki/Adding-Modded-Ores-to-Deep-Beneath)  
   How to locate placed features in other mods (Mekanism, Forbidden Arcanus, etc.) and make them generate in the Deep Beneath.
 
 ---
