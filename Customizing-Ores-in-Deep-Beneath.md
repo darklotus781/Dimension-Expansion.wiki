@@ -66,12 +66,13 @@ Example: disable emerald ore:
 
 ```json
 // data/dimension_expansion/tags/worldgen/placed_feature/deep_beneath/vanilla_ores.json
+// Note:  We doubled Ore Gen in the Deep Beneath, so all vanilla ores use the dimension_expansion namespace!
 {
   "replace": true,
   "values": [
-    "minecraft:ore_coal",
-    "minecraft:ore_diamond",
-    "minecraft:ore_ancient_debris"
+    "dimension_expansion:ore_coal",
+    "dimension_expansion:ore_diamond",
+    "dimension_expansion:ore_ancient_debris"
     // emerald omitted
   ]
 }
@@ -102,7 +103,7 @@ Advanced: completely replace `all_ores`:
 {
   "replace": true,
   "values": [
-    "minecraft:ore_coal",
+    "dimension_expansion:ore_coal",
     "mekanism:ore_osmium",
     "alltheores:ore_silver",
     "dimension_expansion:quartz_ore"
@@ -126,10 +127,10 @@ This bypasses vanilla/modded splits.
 # Sample Datapack
 
 A working example datapack is available here:  
-[DeepBeneathOreTweaks.zip](../../releases/download/latest/DeepBeneathExample.zip)
+[DeepBeneathExample.zip](https://lithiumcraft.com/files/DeepBeneathExample.zip)
 
 ```
-DeepBeneathOreTweaks/
+DeepBeneathExample/
  ├─ pack.mcmeta
  └─ data/
      └─ dimension_expansion/
