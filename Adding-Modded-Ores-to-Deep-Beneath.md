@@ -41,13 +41,13 @@ You can often browse them on the mod’s GitHub or by opening the mod JAR with a
 
 ### Example: Mekanism
 
-* Repo: [[Mekanism GitHub](https://github.com/mekanism/Mekanism/tree/1.21.x/src/datagen/generated/mekanism/data/mekanism/worldgen/placed_feature)](https://github.com/mekanism/Mekanism/tree/1.21.x/src/datagen/generated/mekanism/data/mekanism/worldgen/placed_feature)
+* Repo: [Mekanism GitHub](https://github.com/mekanism/Mekanism/tree/1.21.x/src/datagen/generated/mekanism/data/mekanism/worldgen/placed_feature)
 * File: `ore_fluorite_normal.json`
 * ID: `mekanism:ore_fluorite_normal`
 
 ### Example: Forbidden Arcanus
 
-* Repo: [[Forbidden Arcanus GitHub](https://github.com/stal111/Forbidden-Arcanus/tree/1.21.x/src/generated/resources/data/forbidden_arcanus/worldgen/placed_feature)](https://github.com/stal111/Forbidden-Arcanus/tree/1.21.x/src/generated/resources/data/forbidden_arcanus/worldgen/placed_feature)
+* Repo: [Forbidden Arcanus GitHub](https://github.com/stal111/Forbidden-Arcanus/tree/1.21.x/src/generated/resources/data/forbidden_arcanus/worldgen/placed_feature)
 * File: `arcane_crystal_ore.json`
 * ID: `forbidden_arcanus:arcane_crystal_ore`
 
