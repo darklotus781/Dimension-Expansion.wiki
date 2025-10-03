@@ -47,7 +47,7 @@ You can often browse them on the mod’s GitHub or by opening the mod JAR with a
 
 ### Example: Forbidden Arcanus
 
-* Repo: [Forbidden Arcanus GitHub](https://github.com/stal111/Forbidden-Arcanus/tree/1.21.x/src/generated/resources/data/forbidden_arcanus/worldgen/placed_feature)
+* Repo: [Forbidden Arcanus GitHub](https://github.com/stal111/Forbidden-Arcanus/tree/1.21.x/neoforge/src/generated/resources/data/forbidden_arcanus/worldgen/placed_feature)
 * File: `arcane_crystal_ore.json`
 * ID: `forbidden_arcanus:arcane_crystal_ore`
 
