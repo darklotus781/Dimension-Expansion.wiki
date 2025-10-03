@@ -29,5 +29,6 @@ This wiki provides guides and examples for customizing the Deep Beneath dimensio
 
 ## 🔗 Links
 
-* [[CurseForge Project Page](https://www.curseforge.com/minecraft/mc-mods/dimension-expansion)](https://www.curseforge.com/minecraft/mc-mods/dimension-expansion)
-* [[GitHub Repository](https://github.com/darklotus781/Dimension-Expansion)](https://github.com/darklotus781/Dimension-Expansion)
+* [CurseForge Project Page](https://www.curseforge.com/minecraft/mc-mods/dimension-expansion)
+* [GitHub Repository](https://github.com/darklotus781/Dimension-Expansion)
+* [Discord](https://discord.gg/XH7zCjgUHb)
