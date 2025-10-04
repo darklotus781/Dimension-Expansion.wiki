@@ -17,6 +17,9 @@ This wiki provides guides and examples for customizing the Deep Beneath dimensio
 * [Adding Modded Ores](https://github.com/darklotus781/Dimension-Expansion/wiki/Adding-Modded-Ores-to-Deep-Beneath)  
   How to locate placed features in other mods (Mekanism, Forbidden Arcanus, etc.) and make them generate in the Deep Beneath.
 
+* [Alternative Method of Adding Ores]()
+  A semi-automated method via KubeJS.
+
 ---
 
 ## 🛠 For Modpack Makers
