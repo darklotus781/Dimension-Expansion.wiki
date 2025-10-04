@@ -114,9 +114,9 @@ function makeConfigured(ore) {
     }
 }
 
-function makePlaced(ore) {
+function makePlaced(ore, prefix) {
     return {
-        feature: `dimension_expansion:${ore.name}`,
+        feature: `dimension_expansion:${prefix}${ore.name}`,
         placement: [
             { type: "minecraft:count", count: ore.count },
             { type: "minecraft:in_square" },
@@ -133,26 +133,26 @@ function makePlaced(ore) {
     }
 }
 
-function makeBiomeModifier(ore, set) {
+function makeBiomeModifier(ore, set, prefix) {
     return {
         type: "neoforge:add_features",
         biomes: `#dimension_expansion:mining_features/${set}`,
-        features: [`dimension_expansion:${ore.name}`],
+        features: [`dimension_expansion:${prefix}${ore.name}`],
         step: "underground_ores"
     }
 }
 
-function registerOres(event, ores, set) {
+function registerOres(event, ores, set, prefix) {
     ores.forEach(ore => {
-        event.json(`dimension_expansion:worldgen/configured_feature/${ore.name}.json`, makeConfigured(ore))
-        event.json(`dimension_expansion:worldgen/placed_feature/${ore.name}.json`, makePlaced(ore))
-        event.json(`dimension_expansion:neoforge/biome_modifier/dimension_expansion/${ore.name}_${set}.json`, makeBiomeModifier(ore, set))
+        event.json(`dimension_expansion:worldgen/configured_feature/${prefix}${ore.name}.json`, makeConfigured(ore))
+        event.json(`dimension_expansion:worldgen/placed_feature/${prefix}${ore.name}.json`, makePlaced(ore, prefix))
+        event.json(`dimension_expansion:neoforge/biome_modifier/dimension_expansion/${prefix}${ore.name}_${set}.json`, makeBiomeModifier(ore, set, prefix))
     })
 }
 
 ServerEvents.generateData('after_mods', event => {
-    registerOres(event, deepBeneathOres, "deep_beneath_ores")
-    registerOres(event, miningOres, "mining_ores")
+    registerOres(event, deepBeneathOres, "deep_beneath_ores", "deep_beneath_")
+    registerOres(event, miningOres, "mining_ores", "mining_")
 })
 ```
 
