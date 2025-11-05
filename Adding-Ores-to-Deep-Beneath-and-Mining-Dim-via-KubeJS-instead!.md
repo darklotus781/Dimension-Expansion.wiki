@@ -10,6 +10,62 @@ This page explains how custom ores are added to the **Deep Beneath** and **Minin
 
 This approach means you don’t hardcode ores into biomes—you just drop them into a list and the script generates everything.
 
+### Note:  
+Vanilla Ores DO NOT generate in these dimensions and need to be added as well.
+Here's that example:
+```javascript
+{
+    name: "coal_ore",
+    hosts: { stone: "minecraft:coal_ore", deepslate: "minecraft:deepslate_coal_ore" },
+    yMin: -64, yMax: 320, veinSize: 17, count: 25
+},
+{
+    name: "iron_ore",
+    hosts: { stone: "minecraft:iron_ore", deepslate: "minecraft:deepslate_iron_ore" },
+    yMin: -64, yMax: 320, veinSize: 9, count: 60
+},
+{
+    name: "copper_ore",
+    hosts: { stone: "minecraft:copper_ore", deepslate: "minecraft:deepslate_copper_ore" },
+    yMin: -64, yMax: 320, veinSize: 12, count: 16
+},
+{
+    name: "gold_ore",
+    hosts: { stone: "minecraft:gold_ore", deepslate: "minecraft:deepslate_gold_ore", netherrack: "minecraft:nether_gold_ore" },
+    yMin: -64, yMax: 320, veinSize: 9, count: 8
+},
+{
+    name: "redstone_ore",
+    hosts: { stone: "minecraft:redstone_ore", deepslate: "minecraft:deepslate_redstone_ore" },
+    yMin: -64, yMax: 320, veinSize: 8, count: 10
+},
+{
+    name: "lapis_ore",
+    hosts: { stone: "minecraft:lapis_ore", deepslate: "minecraft:deepslate_lapis_ore" },
+    yMin: -64, yMax: 320, veinSize: 7, count: 6
+},
+{
+    name: "diamond_ore",
+    hosts: { stone: "minecraft:diamond_ore", deepslate: "minecraft:deepslate_diamond_ore" },
+    yMin: -64, yMax: 320, veinSize: 8, count: 7
+},
+{
+    name: "emerald_ore",
+    hosts: { stone: "minecraft:emerald_ore", deepslate: "minecraft:deepslate_emerald_ore" },
+    yMin: -64, yMax: 320, veinSize: 3, count: 4
+},
+{
+    name: "quartz_ore",
+    hosts: { stone: "dimension_expansion:quartz_ore", deepslate: "dimension_expansion:deepslate_quartz_ore", netherrack: "minecraft:nether_quartz_ore" },
+    yMin: -64, yMax: 320, veinSize: 12, count: 16
+},
+{
+    name: "ancient_debris",
+    hosts: { netherrack: "minecraft:ancient_debris" },
+    yMin: -64, yMax: 320, veinSize: 3, count: 2
+}
+```
+
 ## Example: Mekanism Fluorite
 
 ```javascript
@@ -191,6 +247,7 @@ These tags ensure the biome modifiers know where to inject ore features.
 * Add more ores by appending to `deepBeneathOres` or `miningOres`.
 * Adjust `yMin`, `yMax`, `veinSize`, and `count` for tuning.
 * Comment out or remove ores you don’t want.
+* netherrack and endstone layers only exist in the mining dimension, do not add them to the deep beneath array.
 
 This code is meant to be shared—drop it into your modpack, tweak the ore lists, and expand your dimension’s mining variety.
 Pop into our Discord and let us know if you need help or found this helpful!
