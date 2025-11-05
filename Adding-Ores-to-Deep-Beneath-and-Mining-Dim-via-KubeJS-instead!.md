@@ -215,32 +215,6 @@ ServerEvents.generateData('after_mods', event => {
 * Supports both stone and deepslate variants.
 * Balanced for moderate abundance across the vertical range.
 
-## Biome Tags
-
-Ores won’t spawn unless you define biome tags pointing at your dimension biomes. Create these in your datapack:
-These do exist in the mod, you are welcome to create them locally so it "makes sense" and you can set replace to True.
-
-```json
-// data/dimension_expansion/tags/worldgen/biome/mining_features/deep_beneath_ores.json
-{
-  "replace": false,
-  "values": [
-    "dimension_expansion:deep_beneath/abandoned_mines"
-  ]
-}
-```
-
-```json
-// data/dimension_expansion/tags/worldgen/biome/mining_features/mining_ores.json
-{
-  "replace": false,
-  "values": [
-    "dimension_expansion:mining_dimension"
-  ]
-}
-```
-
-These tags ensure the biome modifiers know where to inject ore features.
 
 ## Sharing and Extending
 
